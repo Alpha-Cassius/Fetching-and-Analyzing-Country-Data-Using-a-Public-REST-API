@@ -13,7 +13,7 @@ pip install requests pandas
 ```
 
 ### **Usage**
-1. Open `country_analysis.ipynb`.
+1. Open `main.ipynb`.
 2. Run all cells to see the live summary.
 
 ---
